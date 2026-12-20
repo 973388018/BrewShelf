@@ -1,0 +1,3 @@
+af221ba21ce94367a3c601314ef5d67aba725544e1e9e189ffc23badfbecc348  BrewShelf-1.0.0-macOS-universal.dmg
+ddd9f75c7aded32e70d67b293d7eb8014ae9c49d9f266b5afeaa51560dad3265  BrewShelf-1.0.0-macOS-universal.zip
+36e8c1b232781a750e27038a8c938c9717454b04767267a3a89e3c05f040b83b  BrewShelf-1.0.0-source.zip
