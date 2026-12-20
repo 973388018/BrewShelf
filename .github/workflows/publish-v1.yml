@@ -1,0 +1,67 @@
+name: Publish BrewShelf v1.0.0
+on:
+  push:
+    branches: ['releases/v1.0.0']
+    paths: ['.github/workflows/publish-v1.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == '973388018/BrewShelf'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Verify archived release files
+        run: |
+          set -euo pipefail
+          git init -q
+          git fetch --quiet --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD -- releases/v1.0.0
+          cd releases/v1.0.0
+          echo "0dc15033980c99d5994cfeb155903a219cbfcbfab7d3c42001397c74fb4fc01f  SHA256.txt" | sha256sum -c -
+          sha256sum -c SHA256.txt
+      - name: Publish verified assets against the source commit
+        working-directory: releases/v1.0.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: 973388018/BrewShelf
+        shell: python
+        run: |
+          import hashlib, json, os, pathlib, subprocess
+          repo = os.environ["GH_REPO"]
+          api = f"repos/{repo}"
+          source = "3146d3ebd94657afad94733b857b37273c80d196"
+          tag = "v1.0.0"
+          title, body = pathlib.Path("README.md").read_text().split("\n\n", 1)
+          files = ["SHA256.txt"] + [row.split()[1] for row in pathlib.Path("SHA256.txt").read_text().splitlines()]
+          expected = {f: "sha256:" + hashlib.sha256(pathlib.Path(f).read_bytes()).hexdigest() for f in files}
+
+          def request(path, method="GET", **data):
+              command = ["gh", "api", f"{api}/{path}", "--method", method]
+              if data:
+                  command.extend(["--input", "-"])
+              return json.loads(subprocess.check_output(command, input=json.dumps(data).encode() if data else None))
+
+          assert request("commits/main")["sha"] == source
+          releases = [r for r in request("releases") if r["tag_name"] == tag]
+          assert len(releases) <= 1, "Check duplicate drafts before publishing"
+          if releases:
+              draft = releases[0]
+              assert draft["draft"], "This version is already published"
+          else:
+              draft = request("releases", "POST", tag_name=tag, target_commitish=source, name=title[2:], body=body, draft=True)
+          path = f"releases/{draft['id']}"
+          existing = {a["name"]: a["digest"] for a in draft["assets"]}
+          assert existing.items() <= expected.items(), "Check unexpected draft files"
+          missing = [f for f in files if f not in existing]
+          if missing:
+              subprocess.run(["gh", "release", "upload", tag, *missing], check=True)
+          assets = request(path)["assets"]
+          assert len(assets) == len(files) and all(a["state"] == "uploaded" for a in assets)
+          assert {a["name"]: a["digest"] for a in assets} == expected
+          published = request(path, "PATCH", tag_name=tag, target_commitish=source, name=title[2:],
+                              body=body, draft=False, prerelease=False, make_latest="true")
+          assert not published["draft"] and request(f"commits/{tag}")["sha"] == source
+          print(published["html_url"])
