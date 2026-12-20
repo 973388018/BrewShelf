@@ -1,0 +1,1206 @@
+{
+  "start": "2026-11-20",
+  "end": "2026-12-20",
+  "items": [
+    {
+      "token": "codex",
+      "count": 500466
+    },
+    {
+      "token": "claude-code",
+      "count": 257500
+    },
+    {
+      "token": "claude-code@latest",
+      "count": 143703
+    },
+    {
+      "token": "visual-studio-code",
+      "count": 125669
+    },
+    {
+      "token": "google-chrome",
+      "count": 97822
+    },
+    {
+      "token": "chatgpt",
+      "count": 95015
+    },
+    {
+      "token": "claude",
+      "count": 80033
+    },
+    {
+      "token": "antigravity-cli",
+      "count": 78224
+    },
+    {
+      "token": "android-platform-tools",
+      "count": 73145
+    },
+    {
+      "token": "docker-desktop",
+      "count": 71344
+    },
+    {
+      "token": "postman",
+      "count": 60274
+    },
+    {
+      "token": "firefox",
+      "count": 55468
+    },
+    {
+      "token": "discord",
+      "count": 51243
+    },
+    {
+      "token": "iterm2",
+      "count": 48328
+    },
+    {
+      "token": "1password-cli",
+      "count": 47748
+    },
+    {
+      "token": "gcloud-cli",
+      "count": 43566
+    },
+    {
+      "token": "spotify",
+      "count": 40788
+    },
+    {
+      "token": "blender",
+      "count": 40001
+    },
+    {
+      "token": "whatsapp",
+      "count": 39282
+    },
+    {
+      "token": "stats",
+      "count": 38598
+    },
+    {
+      "token": "libreoffice",
+      "count": 37768
+    },
+    {
+      "token": "zed",
+      "count": 37537
+    },
+    {
+      "token": "antigravity",
+      "count": 37353
+    },
+    {
+      "token": "azure-cli",
+      "count": 35734
+    },
+    {
+      "token": "grok-build-app",
+      "count": 34462
+    },
+    {
+      "token": "tailscale-app",
+      "count": 34253
+    },
+    {
+      "token": "ublue-os/tap/visual-studio-code-linux",
+      "count": 31351
+    },
+    {
+      "token": "stablyai/orca/orca",
+      "count": 31170
+    },
+    {
+      "token": "android-commandlinetools",
+      "count": 30279
+    },
+    {
+      "token": "opencode-desktop",
+      "count": 30235
+    },
+    {
+      "token": "fuse-t",
+      "count": 30119
+    },
+    {
+      "token": "rectangle",
+      "count": 27790
+    },
+    {
+      "token": "ngrok",
+      "count": 26808
+    },
+    {
+      "token": "copilot-cli",
+      "count": 25768
+    },
+    {
+      "token": "raycast",
+      "count": 25193
+    },
+    {
+      "token": "git-credential-manager",
+      "count": 23775
+    },
+    {
+      "token": "obsidian",
+      "count": 23662
+    },
+    {
+      "token": "github",
+      "count": 22594
+    },
+    {
+      "token": "notion",
+      "count": 22390
+    },
+    {
+      "token": "telegram",
+      "count": 22102
+    },
+    {
+      "token": "temurin@17",
+      "count": 21607
+    },
+    {
+      "token": "ollama-app",
+      "count": 21485
+    },
+    {
+      "token": "warp",
+      "count": 20648
+    },
+    {
+      "token": "cc-switch",
+      "count": 20625
+    },
+    {
+      "token": "dotnet-sdk",
+      "count": 19645
+    },
+    {
+      "token": "slack",
+      "count": 19301
+    },
+    {
+      "token": "session-manager-plugin",
+      "count": 19281
+    },
+    {
+      "token": "calibre",
+      "count": 18859
+    },
+    {
+      "token": "dbeaver-community",
+      "count": 18642
+    },
+    {
+      "token": "bitwarden",
+      "count": 18521
+    },
+    {
+      "token": "localsend",
+      "count": 18162
+    },
+    {
+      "token": "iina",
+      "count": 18123
+    },
+    {
+      "token": "ghostty",
+      "count": 18054
+    },
+    {
+      "token": "lm-studio",
+      "count": 17983
+    },
+    {
+      "token": "projectbluefin/tap/chairlift",
+      "count": 17917
+    },
+    {
+      "token": "drawio",
+      "count": 17824
+    },
+    {
+      "token": "wireshark-app",
+      "count": 17753
+    },
+    {
+      "token": "signal",
+      "count": 17406
+    },
+    {
+      "token": "betterdisplay",
+      "count": 17228
+    },
+    {
+      "token": "ublue-os/tap/antigravity-linux",
+      "count": 16882
+    },
+    {
+      "token": "1password",
+      "count": 16852
+    },
+    {
+      "token": "t3-code",
+      "count": 15683
+    },
+    {
+      "token": "obs",
+      "count": 15446
+    },
+    {
+      "token": "microsoft-edge",
+      "count": 15221
+    },
+    {
+      "token": "android-studio",
+      "count": 14925
+    },
+    {
+      "token": "anthropics/tap/ant",
+      "count": 14707
+    },
+    {
+      "token": "utm",
+      "count": 13902
+    },
+    {
+      "token": "temurin@21",
+      "count": 13518
+    },
+    {
+      "token": "orbstack",
+      "count": 13017
+    },
+    {
+      "token": "alfred",
+      "count": 12658
+    },
+    {
+      "token": "docker/tap/sbx",
+      "count": 12627
+    },
+    {
+      "token": "temurin",
+      "count": 12288
+    },
+    {
+      "token": "google-gemini",
+      "count": 12106
+    },
+    {
+      "token": "vlc",
+      "count": 11554
+    },
+    {
+      "token": "figma",
+      "count": 11536
+    },
+    {
+      "token": "blackhole-2ch",
+      "count": 11331
+    },
+    {
+      "token": "codexbar",
+      "count": 10954
+    },
+    {
+      "token": "vorssaint",
+      "count": 10852
+    },
+    {
+      "token": "ublue-os/tap/jetbrains-toolbox-linux",
+      "count": 10847
+    },
+    {
+      "token": "alt-tab",
+      "count": 10774
+    },
+    {
+      "token": "kitty",
+      "count": 10737
+    },
+    {
+      "token": "bruno",
+      "count": 10639
+    },
+    {
+      "token": "zen",
+      "count": 10558
+    },
+    {
+      "token": "hiddenbar",
+      "count": 10349
+    },
+    {
+      "token": "mitmproxy",
+      "count": 10133
+    },
+    {
+      "token": "rustdesk",
+      "count": 10121
+    },
+    {
+      "token": "steipete/tap/codexbar",
+      "count": 9704
+    },
+    {
+      "token": "homebrew-app",
+      "count": 9645
+    },
+    {
+      "token": "etcher",
+      "count": 9611
+    },
+    {
+      "token": "google-drive",
+      "count": 9493
+    },
+    {
+      "token": "godot",
+      "count": 9216
+    },
+    {
+      "token": "jetbrains-toolbox",
+      "count": 8889
+    },
+    {
+      "token": "cursor-cli",
+      "count": 8872
+    },
+    {
+      "token": "font-jetbrains-mono-nerd-font",
+      "count": 8783
+    },
+    {
+      "token": "karabiner-elements",
+      "count": 8492
+    },
+    {
+      "token": "flutter",
+      "count": 8433
+    },
+    {
+      "token": "kiro-cli",
+      "count": 8410
+    },
+    {
+      "token": "dropbox",
+      "count": 8355
+    },
+    {
+      "token": "zulu@17",
+      "count": 8283
+    },
+    {
+      "token": "helium-browser",
+      "count": 8081
+    },
+    {
+      "token": "anomalyco/tap/hex",
+      "count": 8050
+    },
+    {
+      "token": "grok-bot",
+      "count": 8050
+    },
+    {
+      "token": "nikitabobko/tap/aerospace",
+      "count": 7668
+    },
+    {
+      "token": "microsoft-teams",
+      "count": 7579
+    },
+    {
+      "token": "mongodb-compass",
+      "count": 7482
+    },
+    {
+      "token": "brave-browser",
+      "count": 7465
+    },
+    {
+      "token": "grok-build",
+      "count": 7446
+    },
+    {
+      "token": "transmission",
+      "count": 7423
+    },
+    {
+      "token": "ublue-os/tap/asusctl-linux",
+      "count": 7307
+    },
+    {
+      "token": "wechat",
+      "count": 7289
+    },
+    {
+      "token": "gimp",
+      "count": 7204
+    },
+    {
+      "token": "podman-desktop",
+      "count": 7104
+    },
+    {
+      "token": "intellij-idea",
+      "count": 7011
+    },
+    {
+      "token": "tor-browser",
+      "count": 6908
+    },
+    {
+      "token": "freecad",
+      "count": 6872
+    },
+    {
+      "token": "pgadmin4",
+      "count": 6823
+    },
+    {
+      "token": "ungoogled-chromium",
+      "count": 6762
+    },
+    {
+      "token": "wispr-flow",
+      "count": 6720
+    },
+    {
+      "token": "zoom",
+      "count": 6613
+    },
+    {
+      "token": "bambu-studio",
+      "count": 6595
+    },
+    {
+      "token": "arc",
+      "count": 6504
+    },
+    {
+      "token": "maccy",
+      "count": 6460
+    },
+    {
+      "token": "windows-app",
+      "count": 6412
+    },
+    {
+      "token": "temurin@25",
+      "count": 6354
+    },
+    {
+      "token": "zotero",
+      "count": 6335
+    },
+    {
+      "token": "anki",
+      "count": 6320
+    },
+    {
+      "token": "microsoft/git/microsoft-git",
+      "count": 6277
+    },
+    {
+      "token": "paseo",
+      "count": 6149
+    },
+    {
+      "token": "vivaldi",
+      "count": 6130
+    },
+    {
+      "token": "macfuse",
+      "count": 6089
+    },
+    {
+      "token": "onyx",
+      "count": 6037
+    },
+    {
+      "token": "thunderbird",
+      "count": 6019
+    },
+    {
+      "token": "handy",
+      "count": 6006
+    },
+    {
+      "token": "cyberduck",
+      "count": 5952
+    },
+    {
+      "token": "projectbluefin/tap/bluefin-report",
+      "count": 5800
+    },
+    {
+      "token": "kicad",
+      "count": 5789
+    },
+    {
+      "token": "herdr-app",
+      "count": 5726
+    },
+    {
+      "token": "bettertouchtool",
+      "count": 5717
+    },
+    {
+      "token": "sentry-cli",
+      "count": 5687
+    },
+    {
+      "token": "terraform-linters/tap/tflint",
+      "count": 5646
+    },
+    {
+      "token": "raspberry-pi-imager",
+      "count": 5459
+    },
+    {
+      "token": "sourcetree",
+      "count": 5422
+    },
+    {
+      "token": "unity-hub",
+      "count": 5299
+    },
+    {
+      "token": "unsloth",
+      "count": 5216
+    },
+    {
+      "token": "deepseek-harness",
+      "count": 5163
+    },
+    {
+      "token": "temurin@11",
+      "count": 5155
+    },
+    {
+      "token": "clop",
+      "count": 5150
+    },
+    {
+      "token": "ublue-os/tap/lm-studio-linux",
+      "count": 5080
+    },
+    {
+      "token": "magpie",
+      "count": 5069
+    },
+    {
+      "token": "hermes-desktop",
+      "count": 5043
+    },
+    {
+      "token": "openscad@snapshot",
+      "count": 4968
+    },
+    {
+      "token": "pycharm",
+      "count": 4962
+    },
+    {
+      "token": "coteditor",
+      "count": 4953
+    },
+    {
+      "token": "audacity",
+      "count": 4864
+    },
+    {
+      "token": "antigravity-ide",
+      "count": 4830
+    },
+    {
+      "token": "anydesk",
+      "count": 4812
+    },
+    {
+      "token": "linearmouse",
+      "count": 4780
+    },
+    {
+      "token": "lulu",
+      "count": 4744
+    },
+    {
+      "token": "ublue-os/tap/rog-control-center-linux",
+      "count": 4634
+    },
+    {
+      "token": "solidcraft",
+      "count": 4626
+    },
+    {
+      "token": "tinycast",
+      "count": 4619
+    },
+    {
+      "token": "motrix",
+      "count": 4599
+    },
+    {
+      "token": "kiro",
+      "count": 4569
+    },
+    {
+      "token": "puremac",
+      "count": 4538
+    },
+    {
+      "token": "hammerspoon",
+      "count": 4531
+    },
+    {
+      "token": "mos",
+      "count": 4524
+    },
+    {
+      "token": "keepassxc",
+      "count": 4505
+    },
+    {
+      "token": "sikarugir-app/sikarugir/sikarugir",
+      "count": 4496
+    },
+    {
+      "token": "tableplus",
+      "count": 4488
+    },
+    {
+      "token": "telegram-desktop",
+      "count": 4482
+    },
+    {
+      "token": "tuist",
+      "count": 4420
+    },
+    {
+      "token": "onedrive",
+      "count": 4323
+    },
+    {
+      "token": "inkscape",
+      "count": 4317
+    },
+    {
+      "token": "clickhouse",
+      "count": 4299
+    },
+    {
+      "token": "macwhisper",
+      "count": 4257
+    },
+    {
+      "token": "sublime-text",
+      "count": 4241
+    },
+    {
+      "token": "xquartz",
+      "count": 4234
+    },
+    {
+      "token": "opera",
+      "count": 4198
+    },
+    {
+      "token": "github-copilot-app",
+      "count": 4129
+    },
+    {
+      "token": "duckduckgo",
+      "count": 4121
+    },
+    {
+      "token": "rex-app",
+      "count": 4111
+    },
+    {
+      "token": "nvidia-geforce-now",
+      "count": 4035
+    },
+    {
+      "token": "openmtp",
+      "count": 3988
+    },
+    {
+      "token": "shottr",
+      "count": 3982
+    },
+    {
+      "token": "coconutbattery",
+      "count": 3955
+    },
+    {
+      "token": "appcleaner",
+      "count": 3947
+    },
+    {
+      "token": "vercel",
+      "count": 3933
+    },
+    {
+      "token": "temurin@8",
+      "count": 3921
+    },
+    {
+      "token": "caskhub",
+      "count": 3917
+    },
+    {
+      "token": "virtualbox",
+      "count": 3912
+    },
+    {
+      "token": "syncthing-app",
+      "count": 3893
+    },
+    {
+      "token": "orcaslicer",
+      "count": 3891
+    },
+    {
+      "token": "thebrowsercompany-dia",
+      "count": 3889
+    },
+    {
+      "token": "sequel-ace",
+      "count": 3888
+    },
+    {
+      "token": "burp-suite",
+      "count": 3885
+    },
+    {
+      "token": "ladybird",
+      "count": 3876
+    },
+    {
+      "token": "t3-code@nightly",
+      "count": 3846
+    },
+    {
+      "token": "logi-options+",
+      "count": 3814
+    },
+    {
+      "token": "realvnc-connect-viewer",
+      "count": 3800
+    },
+    {
+      "token": "openvpn-connect",
+      "count": 3750
+    },
+    {
+      "token": "font-meslo-lg-nerd-font",
+      "count": 3707
+    },
+    {
+      "token": "netbirdio/tap/netbird-ui",
+      "count": 3700
+    },
+    {
+      "token": "multipass",
+      "count": 3672
+    },
+    {
+      "token": "cmux",
+      "count": 3629
+    },
+    {
+      "token": "terminal-browser",
+      "count": 3619
+    },
+    {
+      "token": "block-goose",
+      "count": 3616
+    },
+    {
+      "token": "steam",
+      "count": 3562
+    },
+    {
+      "token": "displaylink",
+      "count": 3558
+    },
+    {
+      "token": "comfy",
+      "count": 3514
+    },
+    {
+      "token": "downie",
+      "count": 3510
+    },
+    {
+      "token": "aldente",
+      "count": 3501
+    },
+    {
+      "token": "wailbrew",
+      "count": 3497
+    },
+    {
+      "token": "insomnia",
+      "count": 3496
+    },
+    {
+      "token": "dotnet-sdk@10",
+      "count": 3487
+    },
+    {
+      "token": "grandperspective",
+      "count": 3460
+    },
+    {
+      "token": "openclaw",
+      "count": 3460
+    },
+    {
+      "token": "mysqlworkbench",
+      "count": 3391
+    },
+    {
+      "token": "skim",
+      "count": 3350
+    },
+    {
+      "token": "yubico-authenticator",
+      "count": 3340
+    },
+    {
+      "token": "thaw",
+      "count": 3292
+    },
+    {
+      "token": "keka",
+      "count": 3280
+    },
+    {
+      "token": "microsoft-word",
+      "count": 3223
+    },
+    {
+      "token": "macpacker",
+      "count": 3218
+    },
+    {
+      "token": "adobe-acrobat-reader",
+      "count": 3208
+    },
+    {
+      "token": "microsoft-auto-update",
+      "count": 3176
+    },
+    {
+      "token": "microsoft-excel",
+      "count": 3163
+    },
+    {
+      "token": "basictex",
+      "count": 3118
+    },
+    {
+      "token": "cuadriver",
+      "count": 3091
+    },
+    {
+      "token": "photocraft",
+      "count": 3068
+    },
+    {
+      "token": "librewolf",
+      "count": 3067
+    },
+    {
+      "token": "beekeeper-studio",
+      "count": 3023
+    },
+    {
+      "token": "freelens",
+      "count": 3021
+    },
+    {
+      "token": "pdfcraft",
+      "count": 2985
+    },
+    {
+      "token": "devin-cli",
+      "count": 2979
+    },
+    {
+      "token": "font-hack-nerd-font",
+      "count": 2970
+    },
+    {
+      "token": "swiftbar",
+      "count": 2960
+    },
+    {
+      "token": "tunnelblick",
+      "count": 2874
+    },
+    {
+      "token": "font-sketchybar-app-font",
+      "count": 2864
+    },
+    {
+      "token": "proton-pass",
+      "count": 2822
+    },
+    {
+      "token": "thaw@beta",
+      "count": 2817
+    },
+    {
+      "token": "emacs-app",
+      "count": 2787
+    },
+    {
+      "token": "proxyman",
+      "count": 2776
+    },
+    {
+      "token": "cryptomator",
+      "count": 2768
+    },
+    {
+      "token": "datagrip",
+      "count": 2750
+    },
+    {
+      "token": "blackhole-16ch",
+      "count": 2741
+    },
+    {
+      "token": "coderabbit",
+      "count": 2730
+    },
+    {
+      "token": "netnewswire",
+      "count": 2729
+    },
+    {
+      "token": "microsoft-powerpoint",
+      "count": 2695
+    },
+    {
+      "token": "moonlight",
+      "count": 2684
+    },
+    {
+      "token": "mole-app",
+      "count": 2671
+    },
+    {
+      "token": "monitorcontrol",
+      "count": 2637
+    },
+    {
+      "token": "redis-insight",
+      "count": 2636
+    },
+    {
+      "token": "osaurus",
+      "count": 2619
+    },
+    {
+      "token": "font-fira-code-nerd-font",
+      "count": 2581
+    },
+    {
+      "token": "powershell@preview",
+      "count": 2580
+    },
+    {
+      "token": "libracoder/kiri/kiri",
+      "count": 2577
+    },
+    {
+      "token": "secretive",
+      "count": 2548
+    },
+    {
+      "token": "neovide-app",
+      "count": 2534
+    },
+    {
+      "token": "linear",
+      "count": 2524
+    },
+    {
+      "token": "affinity",
+      "count": 2483
+    },
+    {
+      "token": "element",
+      "count": 2455
+    },
+    {
+      "token": "mattermost",
+      "count": 2454
+    },
+    {
+      "token": "xcodes-app",
+      "count": 2453
+    },
+    {
+      "token": "firefox@developer-edition",
+      "count": 2450
+    },
+    {
+      "token": "gcc-arm-embedded",
+      "count": 2439
+    },
+    {
+      "token": "krita",
+      "count": 2431
+    },
+    {
+      "token": "tencent-meeting",
+      "count": 2429
+    },
+    {
+      "token": "markedit",
+      "count": 2424
+    },
+    {
+      "token": "cloudflare-warp",
+      "count": 2408
+    },
+    {
+      "token": "easydict",
+      "count": 2403
+    },
+    {
+      "token": "artcraft-launcher",
+      "count": 2399
+    },
+    {
+      "token": "wechatwebdevtools",
+      "count": 2381
+    },
+    {
+      "token": "wordcraft",
+      "count": 2368
+    },
+    {
+      "token": "markdown-preview",
+      "count": 2344
+    },
+    {
+      "token": "vscodium",
+      "count": 2343
+    },
+    {
+      "token": "teamviewer",
+      "count": 2336
+    },
+    {
+      "token": "openchamber",
+      "count": 2310
+    },
+    {
+      "token": "font-jetbrains-mono",
+      "count": 2302
+    },
+    {
+      "token": "grammarly-desktop",
+      "count": 2261
+    },
+    {
+      "token": "agentsview",
+      "count": 2258
+    },
+    {
+      "token": "tablepro",
+      "count": 2240
+    },
+    {
+      "token": "visual-studio-code@insiders",
+      "count": 2231
+    },
+    {
+      "token": "dbx",
+      "count": 2223
+    },
+    {
+      "token": "qlmarkdown",
+      "count": 2218
+    },
+    {
+      "token": "granola",
+      "count": 2206
+    },
+    {
+      "token": "nordvpn",
+      "count": 2172
+    },
+    {
+      "token": "tigervnc",
+      "count": 2166
+    },
+    {
+      "token": "typora",
+      "count": 2156
+    },
+    {
+      "token": "clash-verge-rev",
+      "count": 2156
+    },
+    {
+      "token": "dockdoor",
+      "count": 2150
+    },
+    {
+      "token": "quicklook-video",
+      "count": 2144
+    },
+    {
+      "token": "purge",
+      "count": 2088
+    },
+    {
+      "token": "claudebar",
+      "count": 2063
+    },
+    {
+      "token": "mactex-no-gui",
+      "count": 2060
+    },
+    {
+      "token": "microsoft-azure-storage-explorer",
+      "count": 2055
+    },
+    {
+      "token": "gitkraken",
+      "count": 2052
+    },
+    {
+      "token": "musescore",
+      "count": 2047
+    },
+    {
+      "token": "cleanshot",
+      "count": 2041
+    },
+    {
+      "token": "zulu@8",
+      "count": 2023
+    },
+    {
+      "token": "todoist-app",
+      "count": 2023
+    }
+  ]
+}
